@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Sign Up</title>
+  <link rel="icon" href="../allignlogo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+</head>
+<body>
+    <nav>
+    <div class="nav-brand" ><img src="../allignlogo.png" style="margin-right: 10px;vertical-align: middle; width: 40px; height: 40px;">allign</div>
+    <div class="nav-links">
+     <a href="../index.html">Home</a>
+    </div>
+    </nav>
+  <div class="container">
+    <div class="form-container">
+      <h1 class="heading">welcome! </h1>
+      <p class="subheading">Please login or sign up to continue.</p>
+
+      <!-- Login Form -->
+      <form id="login-form" class="form">
+        <label for="email">Email</label>
+        <div class="input-container">
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          <button type="button" class="clear-btn" onclick="clearField('email')">×</button>
+        </div>
+
+        <label for="password">Password</label>
+        <div class="input-container">
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+          <button type="button" class="toggle-password" onclick="togglePasswordVisibility('password')">👀</button>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+
+        <p class="switch-form">Don't have an account? <a href="javascript:void(0);" id="switch-to-signup">Sign up</a></p>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form id="signup-form" class="form" style="display: none;">
+        <div class="input-container">
+          <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+        </div>
+      
+        <div class="input-container">
+          <input type="email" id="new-email" name="new-email" placeholder="Enter your email" required>
+        </div>
+      
+        <div class="input-container">
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+        </div>
+      
+        <div class="input-container password-container">
+          <input type="password" id="new-password" name="new-password" placeholder="Enter your password" required>
+          <button type="button" class="toggle-password" onclick="togglePasswordVisibility('new-password')">👀</button>
+        </div>
+      
+        <div class="input-container password-container">
+          <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+          <button type="button" class="toggle-password" onclick="togglePasswordVisibility('confirm-password')">👀</button>
+        </div>
+        <div class="button-row">
+            <button type="reset" class="btn btn-secondary">Clear</button>
+            <button type="submit" class="btn">Sign Up</button>
+          </div>
+          
+      
+        <p class="switch-form">Already have an account? <a href="javascript:void(0);" id="switch-to-login">Login</a></p>
+      </form>
+      
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

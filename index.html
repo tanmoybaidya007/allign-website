@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>allign –Wellness Redefined</title>
+  <link rel="icon" href="allignlogo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    @font-face {
+      font-family: 'Monteserrat', sans-serif;
+      src: url('https://fonts.googleapis.com/css?family=Montserrat' ) format('woff');
+      font-weight: bold;
+      font-style: normal;
+    }
+    
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #fff;
+      color: #222;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 3rem;
+      background: #ffffff69;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .nav-brand {
+      font-family: 'syncopate', sans-serif;
+      font-size: 2rem;
+      color: #FE35C1;
+    }
+
+    .nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a, .dropdown {
+  position: relative;
+  color: #555;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: color 0.1s ease;
+  margin-left: 2rem;
+}
+
+
+
+.nav-links a:hover, .dropdown:hover > a {
+  color: #FE35C1;
+}
+
+.dropdown:hover .dropdown-content {
+  display:block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f02ff03c;
+  backdrop-filter:blur(10px);
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  top: 100%;
+  left: 0;
+  padding: 0rem;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #555;
+  text-decoration:solid;
+  padding: 0.5rem 0;
+  display: block;
+  text-align:center;
+  margin-left: 0;
+}
+
+.dropdown-content a:hover {
+  background-color: #8a609d;
+  color: #ffffff;
+}
+
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(180deg, #ffe8f5 0%, #fff 100%);
+    }
+
+    header h1 {
+      font-family: 'syncopate', sans-serif;
+      font-size: 6rem;
+      background: linear-gradient(to right, #7F00FF, #FE35C1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0rem;
+    }
+    header h3{
+        font-family: 'Montserrat', sans-serif;
+        color:#444;
+        font-size: 1.55rem;
+        margin-top: 0rem;
+        margin-bottom: 2rem;
+
+    }
+    header p {
+      font-size: 1.3rem;
+      color: #444;
+      max-width: 650px;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: #C245FB;
+      color: #fff;
+      padding: 0.75rem 2rem;
+      border-radius: 2rem;
+      border: none;
+      cursor: pointer;
+      font-size: 1.5rem;
+      box-shadow: 3px 5px 4px 4px  #dedddd;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #a232dc;
+    }
+    
+    section {
+      padding: 6rem 2rem;
+    }
+
+    .section-heading {
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 3rem;
+      background: linear-gradient(to right, #7F00FF, #FE35C1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 1rem;
+      padding: 2rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #FE35C1;
+      margin-bottom: 1rem;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 1rem;
+    }
+
+    .visuals {
+      display: flex;
+      gap: 2rem;
+      overflow-x: auto;
+      margin-top: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .visuals img {
+      flex-shrink: 0;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      height: 60vh;
+      background-color: #D29DD3;
+      font-size: 0.9rem;
+      color: #222;
+    }
+    footer a{
+        color:#222;
+        text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-brand"><img src="allignlogo.png" style="margin-right: 10px;vertical-align: middle; width: 40px; height: 40px;">allign</div>
+        <div class="nav-links">
+          <a href="login/login.html">Sign in</a>
+          <div class="dropdown">
+            <a href="#wellness">Services</a>
+            <div class="dropdown-content">
+              <a href="#sexologists">Sexologists</a>
+              <a href="#psychologists">Psychologists</a>
+              <a href="#therapists">Therapists</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a href="products/product.html">Products</a>
+            <div class="dropdown-content">
+              <a href="products/product.html">Hygiene & personal care</a>
+              <a href="products/product.html">Lubricants & condoms</a>
+              <a href="products/product.html">Supplements & medications</a>
+              <a href="products/product.html">Toys & Accessories</a>
+              <a href="products/product.html">Intimacy enhancers</a>
+              <a href="products/product.html">Therapy tools</a>
+            </div>
+          </div>
+          <div class="dropdown">
+          <a href="#services">Programs</a>
+          <div class="dropdown-content">
+            <a href="#Therapy sessions">Therapy Sessions</a>
+            <a href="#workshops and talks">Workshops and talks</a>
+            <a href="#1-1 consultations">1-1 Consultations</a>
+            
+          </div>
+        </div>
+          <a href="#about">About</a>
+        </div>
+      </nav>
+      
+
+  <header>
+    <h1 style="letter-spacing: 0.07em;">allign</h1>
+    <h3>Breaking taboos, building confidence.</h3>
+    <p>Welcome to a curated world of intimate care and self-love.<br> Wellness begins with you.</p>
+    <button class="btn"><a href="login/login.html" style="text-decoration: none ; font-size: 1.5rem; color: #fff;">Sign In</a></button>
+    <p style="margin: 1%; font-size: small;">Don't have an account?<a href="login/login.html" style="text-decoration: none; font-size: medium;"> Sign Up</a></p>
+  </header>
+
+  <section id="wellness">
+    <h2 class="section-heading">Meet Our Experts</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="lady doc.jpg" alt="doc" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+        <h3>Dr. Aisha Ray</h3>
+        <p>Certified Sexologist with 10+ years helping individuals and couples find clarity and comfort in their relationships.</p>
+      </div>
+      <div class="card">
+        <img src="dr kabir mehat .png" alt="dr kabir" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+        <h3>Dr. Sanjeev Chaurasia</h3>
+        <p>Psychiatrist & Intimacy Coach offering empathetic, judgment-free care tailored to your mental and emotional wellness.</p>
+      </div>
+      <div class="card">
+        <img src="relationship guide .png" alt="workshop" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ; ">
+        <h3>Rhea Kapoor</h3>
+        <p>Relationship Therapist and Consent Educator focused on healing, communication, and self-discovery.</p>
+      </div>
+    </div>
+  </section>
+   
+  <section id="products">
+    <h2 class="section-heading">Curated Products</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Toys</h3>
+        <p>Ergonomic, elegant, and expertly crafted for the most intimate moments.</p>
+      </div>
+      <div class="card">
+        <h3>Luxury Lubricants</h3>
+        <p>Body-safe, all-natural blends for enhanced pleasure and comfort.</p>
+      </div>
+      <div class="card">
+        <h3>Body Accessories</h3>
+        <p>Wear your confidence — curated pieces for bold self-expression.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-heading">Intimate Wellness Programs</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="therapy.png" alt="therapy" style="border-radius: 1rem ;margin-top: 10px; margin-bottom: 10px ;">
+        <h3>Therapy Sessions</h3>
+        <p>Professional support for individuals and couples exploring connection and desire.</p>
+      </div>
+      <div class="card">
+        <img src="workshop.png" alt="workshop" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+        <h3>Workshops & Talks</h3>
+        <p>Empowering education on intimacy, consent, self-love, and sexual health.</p>
+      </div>
+      <div class="card">
+        <img src="1-1-icon.png" alt="Coaching" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+        <h3>1:1 Coaching</h3>
+        <p>Tailored guidance to support your unique wellness and relationship journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-heading">Our Mission</h2>
+    <p style="text-align:center; font-size: large; max-width: 700px; margin: 0 auto; color:#444;">
+      allign is a new-age intimate wellness brand rooted in empowerment, inclusivity, and aesthetic living.
+      We believe pleasure is wellness, and everyone deserves access to safe, luxurious tools and support to explore it.
+    </p>
+    <div class="visuals">
+      <img src="banner1.jpg" alt="Wellness 1">
+      <img src="banner2.jpeg" alt="Wellness 2">
+      <img src="banner1.jpg" alt="Wellness 3">
+    </div>
+  </section>
+  <section id="products">
+    <h2 class="section-heading">Download the App</h2>
+    <div class="grid">
+        <div class="card">
+            <h2> Get help from experts , Only on our App!</h2>
+           <div class="visuals">
+            <img src="app banner1.jpg" alt="download the app" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+            <img src="app banner 2.png" alt="download the app" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+            <img src="app banner 3.jpg" alt="download the app" style="border-radius: 1rem ;margin-top: 20px; margin-bottom: 20px ;">
+           </div>
+            <img src="download android.png" style="height: 70px; margin-right: 30px ; margin-bottom: 30px;">
+            <img src="download iOS.png" style="height: 70px; margin-bottom: 30px;"><br>
+            <button class="btn">Download</button>
+            
+        </div>
+    </div>
+    </section>
+
+  <footer>
+    <div class="footer">
+        <div class="section">
+            <strong>Legal</strong><br>
+            <a href="landing/policy.html" >Privacy Policy</a> |
+            <a href="landing/policy.html">Terms of Service</a>
+        </div>
+        <div class="section">
+            <strong>Contact</strong><br>
+            Email: help.miamor.india@gmail.com<br>
+            Phone: +91 7754947534
+        </div>
+        <div class="section">
+            <strong>Let's be Friends </strong>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/19Y4yGhRRk/"target="_blank" rel="noopener noreferrer"><img src="facebook-icon.png" alt="Facebook"></a>
+                <a href="https://x.com/mi_amor_ind?t=42k3fD-DQ_elePdxJiEJ-Q&s=08" target="_blank" rel="noopener noreferrer"><img src="twitter-icon.png" alt="Twitter"></a>
+                <a href="#"><img src="linkedin-icon.png" alt="LinkedIn"></a>
+                <a href="https://www.instagram.com/miamor.ind?utm_source=qr&igsh=cXpzZDQxNzlvc3R1"target="_blank" rel="noopener noreferrer"><img src="instagram-icon.png" alt="Instagram"></a>
+            </div>
+        </div>
+        </div>
+    &copy; 2025 mi amor. All rights reserved.
+  </footer>
+
+</body>
+</html>
